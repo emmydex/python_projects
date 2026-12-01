@@ -32,8 +32,11 @@ def show_task():
                     # instead of using the task_input, i could use tasks and check if the list is occupied
                     if tasks :
                         print(f"This are all the added tasks: {number}, {task}")  
-                    else:
-                        print("no tasks available")
+
+                # the else statement is not needed as i already checked if task is empty
+                    
+                    # else:
+                    #     print("no tasks available")
 
 
         # this function shows the tasks and marks the selected ones as done
