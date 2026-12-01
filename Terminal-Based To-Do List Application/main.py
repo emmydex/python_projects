@@ -69,7 +69,8 @@ def mark_complete():
                     # - Reject an index greater than or equal to the list length.
                     # You need to fix this in both mark_complete() and delete_task().
 
-                if  index >= len(tasks) or index < 0:
+                # it should be "and" because both expression should be True 
+                if  index >= len(tasks) and index < 0:
                     print("invalid number!, try again")
                     continue
                         
