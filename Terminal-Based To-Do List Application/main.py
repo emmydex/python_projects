@@ -134,8 +134,8 @@ def main_menu():
         # i renamed the variable and moved the dictionary outside the loop
         option_list = {1 : new_task, 2 : show_task, 3 : mark_complete, 4 : delete_task, 5 : exit_program}
 
-        while True:
-            try:
+        # removed the inner loop.
+        try:
                 choose = int(input("choose an option "))    
                 if choose not in option_list:
                     print("not a valid input, try again")
@@ -150,7 +150,7 @@ def main_menu():
                 
                 
                                     
-            except ValueError:
+        except ValueError:
                 print(" oops!, not a valid input")
         
 
