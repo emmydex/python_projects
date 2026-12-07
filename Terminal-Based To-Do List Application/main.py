@@ -1,13 +1,8 @@
 
 # used the import sys and the .exit() for the last function which is exiting the program
 import sys
-tasks = []            
-
-
-    # this function adds a new task and appends it to the tasks list
+tasks = []
   
-
-
 
 def new_task():
     while True:
@@ -20,7 +15,6 @@ def new_task():
         tasks.append({"task": task_input, "Done": False})
         print(f"Task '{task_input}' added successfully.")
         break
-            
 
 
 # this function shows the tasks available
@@ -35,15 +29,9 @@ def show_task():
                     if tasks :
                         print(f"This are all the added tasks: {number}, {task}")  
 
-                # the else statement is not needed as i already checked if task is empty
-                    
-                    # else:
-                    #     print("no tasks available")
 
 
-        # this function shows the tasks and marks the selected ones as done
-
-    
+# this function shows the tasks and marks the selected ones as done
 def mark_complete():
         # this displays all visible tasks 
         show_task()
@@ -57,37 +45,15 @@ def mark_complete():
             try:
                 index = int(input("Enter task number to mark done: "))-1
 
-                    # Remember that you subtract one from the user's selection.
-
-                    # Suppose your list contains three tasks:
-                    # User selection	Index after subtracting 1
-                    # 1	                    0
-                    # 2	                    1
-                    # 3	                    2
-
-                    # Your condition rejects index 0, meaning the user cannot select the first task.
-
-                    # It also allows index 3, which doesn't exist.
-
-                    # The correct logical rule is:
-                    # - Reject an index below zero.
-                    # - Reject an index greater than or equal to the list length.
-                    # You need to fix this in both mark_complete() and delete_task().
-
                 # it should be "and" because both expression should be True 
                 if  index >= len(tasks) and index < 0:
                     print("invalid number!, try again")
                     continue
                         
                 else:
-                        # i was calling the index of a lowercase ["done"] instead of ["Done"],
-                        # so it kept printing ["Done"] = False together with ["done"] = True
                     tasks[index]["Done"] = True
                     print("Marked as done!")
                     break
-
-                        # this exeption should catch both the ValueError and IndexError
-                        # fixed the SyntaxError where two exeptions should be inside parenthesis
             except (ValueError, IndexError):
                 print("Please enter a valid number")
                 
