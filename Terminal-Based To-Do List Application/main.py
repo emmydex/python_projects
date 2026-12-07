@@ -12,7 +12,9 @@ def new_task():
             print("can not be empty or whitespace")
             continue
 
+        
         tasks.append({"task": task_input, "Done": False})
+        
         print(f"Task '{task_input}' added successfully.")
         break
 
@@ -23,6 +25,9 @@ def show_task():
             if not tasks:
                  print("list is empty")
             else:
+                # trying to remove leading and trailing whitespace still havent got it.
+                for task in tasks:
+                     task["task"] = task["task"].strip()
             # the enumerate gives each task a visible number 
                 for number, task in enumerate(tasks, start=1):
                     # instead of using the task_input, i could use tasks and check if the list is occupied
