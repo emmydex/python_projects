@@ -73,7 +73,8 @@ def delete_task():
                         print("invalid input, try again")
                         continue
                     else:
-                        del_task = tasks.pop(delete)
+                        # i dont think i have to pass this method to a variable unless i want to display the deleted task
+                        tasks.pop(delete)
                         print("task successfully deleted")
                     break
 
