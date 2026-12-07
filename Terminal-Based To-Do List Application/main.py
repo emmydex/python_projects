@@ -1,3 +1,5 @@
+
+# used the import sys and the .exit() for the last function which is exiting the program
 import sys
 tasks = []            
 
