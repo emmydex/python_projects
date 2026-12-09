@@ -6,7 +6,7 @@ tasks = []
 
 def new_task():
     while True:
-        task_input = input("enter new task ")
+        task_input = input("enter new task ").strip()
         # used the strip() method to catch whitespaces
         if not task_input or not task_input.strip():
             print("can not be empty or whitespace")
@@ -25,9 +25,6 @@ def show_task():
             if not tasks:
                  print("list is empty")
             else:
-                # trying to remove leading and trailing whitespace still havent got it.
-                for task in tasks:
-                     task["task"] = task["task"].strip()
             # the enumerate gives each task a visible number 
                 for number, task in enumerate(tasks, start=1):
                     # instead of using the task_input, i could use tasks and check if the list is occupied
