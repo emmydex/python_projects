@@ -29,7 +29,7 @@ def show_task():
                 for number, task in enumerate(tasks, start=1):
                     # instead of using the task_input, i could use tasks and check if the list is occupied
                     if task["Done"] == False:
-                        print(f"{number}, {task} pending")
+                        print(f" pending")
                     else:
                          print(f" {number}, {task} complete")
 
