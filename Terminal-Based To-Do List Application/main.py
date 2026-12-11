@@ -14,7 +14,7 @@ def new_task():
 
         
         tasks.append({"task": task_input, "Done": False})
-        
+
         print(f"Task '{task_input}' added successfully.")
         break
 
@@ -28,8 +28,10 @@ def show_task():
             # the enumerate gives each task a visible number 
                 for number, task in enumerate(tasks, start=1):
                     # instead of using the task_input, i could use tasks and check if the list is occupied
-                    if tasks :
-                        print(f"This are all the added tasks: {number}, {task}")  
+                    if task["Done"] == False:
+                        print(f"{number}, {task} pending")
+                    else:
+                         print(f" {number}, {task} complete")
 
 
 
